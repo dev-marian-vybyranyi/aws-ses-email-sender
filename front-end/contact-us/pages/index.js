@@ -5,7 +5,7 @@ export default function Home() {
     event.preventDefault();
 
     const res = await fetch(
-      "https://7y7vfea106.execute-api.us-east-1.amazonaws.com/dev/contact-us",
+      "/api/contact-us",
       {
         body: JSON.stringify({
           to: event.target.to.value,
